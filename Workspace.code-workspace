@@ -25,6 +25,8 @@
     "cSpell.words": [
       "LÖVE",
       "ovaltutu"
-    ]
+    ],
+    "Lua.diagnostics.globals": ["vim", "love", "hs"],
+    "Lua.runtime.version": "LuaJIT"
   }
 }
